@@ -1,0 +1,85 @@
+/* Membrayn Audience Manager: front-end form styles.
+   Scope custom CSS with .mam-form-{ID}. Colours come from CSS variables set per form. */
+.mam-form-wrap {
+	--mam-primary: #2563eb;
+	--mam-btn-text: #fff;
+	--mam-text: #1f2937;
+	--mam-bg: #fff;
+	--mam-border: #d1d5db;
+	--mam-radius: 6px;
+	--mam-font: 16px;
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 1.25em;
+	background: var(--mam-bg);
+	color: var(--mam-text);
+	font-size: var(--mam-font);
+	line-height: 1.5;
+	border-radius: var(--mam-radius);
+}
+.mam-form-wrap *, .mam-form-wrap *::before, .mam-form-wrap *::after { box-sizing: border-box; }
+.mam-form-wrap [hidden] { display: none !important; }
+
+.mam-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1em 1.25em; }
+.mam-field { grid-column: span 12; min-width: 0; }
+.mam-field.mam-w-66 { grid-column: span 8; }
+.mam-field.mam-w-50 { grid-column: span 6; }
+.mam-field.mam-w-33 { grid-column: span 4; }
+.mam-field.mam-w-25 { grid-column: span 3; }
+.mam-field[data-type="hidden"] { display: none; }
+@media (max-width: 600px) { .mam-field { grid-column: span 12 !important; } }
+
+.mam-label { display: block; margin: 0 0 .35em; font-weight: 600; padding: 0; }
+.mam-req { color: #b91c1c; }
+.mam-help { margin-top: .3em; font-size: .85em; opacity: .75; }
+
+.mam-input {
+	display: block; width: 100%; max-width: 100%;
+	padding: .6em .75em; margin: 0;
+	font: inherit; color: inherit; background: #fff;
+	border: 1px solid var(--mam-border); border-radius: var(--mam-radius);
+}
+textarea.mam-input { resize: vertical; min-height: 7em; }
+.mam-input:focus, .mam-btn:focus-visible, .mam-choice input:focus-visible {
+	outline: 2px solid var(--mam-primary); outline-offset: 2px;
+}
+.mam-group { border: 0; margin: 0; padding: 0; min-width: 0; }
+.mam-choice { display: flex; align-items: flex-start; gap: .5em; margin: .3em 0; font-weight: 400; cursor: pointer; }
+.mam-choice input { margin-top: .3em; flex: none; accent-color: var(--mam-primary); }
+
+.mam-invalid .mam-input { border-color: #b91c1c; }
+.mam-error { color: #b91c1c; font-size: .875em; margin-top: .3em; min-height: 0; }
+.mam-error:empty { display: none; }
+
+.mam-actions { display: flex; flex-wrap: wrap; gap: .75em; margin-top: 1.25em; }
+.mam-btn {
+	display: inline-block; cursor: pointer;
+	padding: .7em 1.5em; font: inherit; font-weight: 600; line-height: 1.2;
+	color: var(--mam-btn-text); background: var(--mam-primary);
+	border: 1px solid var(--mam-primary); border-radius: var(--mam-radius);
+}
+.mam-btn:hover { filter: brightness(.92); }
+.mam-btn[disabled] { opacity: .6; cursor: wait; }
+.mam-wa { background: #25d366; border-color: #25d366; color: #073b1c; text-decoration: none; }
+.mam-btn-secondary { color: var(--mam-primary); background: transparent; }
+
+.mam-steps-nav { display: flex; gap: 1em; list-style: none; margin: 0 0 1.25em; padding: 0; flex-wrap: wrap; }
+.mam-steps-nav li { display: flex; align-items: center; gap: .5em; opacity: .55; font-weight: 600; }
+.mam-steps-nav li.is-active, .mam-steps-nav li.is-done { opacity: 1; }
+.mam-step-num {
+	display: inline-flex; align-items: center; justify-content: center;
+	width: 1.8em; height: 1.8em; border-radius: 50%;
+	border: 2px solid var(--mam-primary); font-size: .85em;
+}
+.mam-steps-nav li.is-active .mam-step-num, .mam-steps-nav li.is-done .mam-step-num { background: var(--mam-primary); color: var(--mam-btn-text); }
+
+.mam-message { margin-top: 1em; }
+.mam-message:empty { display: none; }
+.mam-message.mam-error { color: #b91c1c; }
+.mam-success { padding: 1em; border-left: 4px solid #16a34a; background: #f0fdf4; border-radius: var(--mam-radius); }
+.mam-notice { font-size: .9em; opacity: .8; }
+
+/* Honeypot: off-screen, not display:none, so simple bots still fill it. */
+.mam-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) { .mam-form-wrap * { scroll-behavior: auto !important; } }

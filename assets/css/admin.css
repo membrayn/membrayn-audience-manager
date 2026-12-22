@@ -1,0 +1,88 @@
+/* Membrayn Audience Manager: admin styles */
+.mam-wrap .mam-danger, .mam-wrap a.mam-danger { color: #b32d2e; }
+.mam-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e5e7eb; color: #1f2937; }
+.mam-badge-new, .mam-badge-active, .mam-badge-sent, .mam-badge-resolved { background: #dcfce7; color: #166534; }
+.mam-badge-in_progress { background: #fef3c7; color: #92400e; }
+.mam-badge-failed, .mam-badge-spam { background: #fee2e2; color: #991b1b; }
+.mam-badge-draft { background: #e5e7eb; color: #374151; }
+tr.mam-unread td, tr.mam-unread th { font-weight: 600; }
+.mam-empty { background: #fff; border: 1px dashed #c3c4c7; padding: 32px; text-align: center; }
+.mam-filters { margin: 12px 0; display: flex; gap: 8px; flex-wrap: wrap; }
+
+.mam-card { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 16px 20px; margin: 16px 0; }
+.mam-card h2 { margin-top: 0; font-size: 16px; }
+.mam-import { max-width: 520px; }
+.mam-detail { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: start; }
+@media (max-width: 960px) { .mam-detail { grid-template-columns: 1fr; } }
+.mam-kv { width: 100%; border-collapse: collapse; }
+.mam-kv th { width: 32%; text-align: left; vertical-align: top; padding: 8px 12px 8px 0; color: #50575e; }
+.mam-kv td { padding: 8px 0; border-top: 1px solid #f0f0f1; word-break: break-word; }
+.mam-kv tr:first-child td { border-top: 0; }
+.mam-timeline { list-style: none; margin: 12px 0 0; padding: 0; }
+.mam-timeline li { padding: 10px 0 10px 14px; border-left: 3px solid #c3c4c7; margin-bottom: 4px; }
+.mam-timeline li.mam-t-note { border-left-color: #dba617; background: #fffbea; }
+.mam-timeline small { color: #787c82; }
+
+.mam-templates { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 16px; }
+.mam-template-card { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 16px 20px; }
+.mam-template-card h3 { margin-top: 0; }
+
+.mam-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 16px 0; }
+.mam-stat { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 14px 18px; }
+.mam-stat-n { font-size: 28px; font-weight: 600; line-height: 1.1; }
+.mam-stat-l { color: #50575e; }
+.mam-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 960px) { .mam-cols { grid-template-columns: 1fr; } }
+.mam-bars { display: flex; align-items: flex-end; gap: 6px; height: 140px; padding-top: 8px; }
+.mam-bar { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.mam-bar span { display: block; width: 100%; background: #2563eb; border-radius: 3px 3px 0 0; min-height: 2px; }
+.mam-bar small { font-size: 10px; color: #787c82; margin-top: 4px; }
+
+/* Builder */
+.mam-topbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 16px 0 8px; }
+.mam-title { flex: 1; min-width: 200px; font-size: 18px; padding: 6px 10px; }
+.mam-shortcode { cursor: pointer; padding: 4px 8px; }
+.mam-status { color: #787c82; min-width: 120px; }
+.mam-status.ok { color: #166534; }
+.mam-status.err { color: #b32d2e; }
+.mam-panel { background: #fff; border: 1px solid #dcdcde; border-top: 0; padding: 16px; }
+.mam-fields-layout { display: grid; grid-template-columns: 180px minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+@media (max-width: 1100px) { .mam-fields-layout { grid-template-columns: 1fr; } }
+.mam-palette { display: flex; flex-direction: column; gap: 6px; }
+.mam-palette h3 { margin: 0; }
+.mam-pal-item { text-align: left; padding: 8px 10px; background: #f6f7f7; border: 1px solid #c3c4c7; border-radius: 3px; cursor: grab; }
+.mam-pal-item:hover { background: #f0f6fc; border-color: #2271b1; }
+.mam-canvas { min-height: 240px; border: 2px dashed #dcdcde; border-radius: 4px; padding: 10px; }
+.mam-drop-hint { color: #787c82; text-align: center; padding: 60px 10px; }
+.mam-card-field { display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px; margin-bottom: 8px; background: #fff; border: 1px solid #c3c4c7; border-radius: 3px; cursor: grab; }
+.mam-card-field.is-selected { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.mam-card-field.is-over { border-top: 3px solid #2271b1; }
+.mam-card-field.is-step { background: #f0f6fc; border-style: dashed; }
+.mam-cf-meta { margin-top: 4px; display: flex; gap: 6px; flex-wrap: wrap; }
+.mam-tag { font-size: 11px; background: #f0f0f1; padding: 1px 7px; border-radius: 9px; color: #50575e; }
+.mam-tag-logic { background: #fef3c7; color: #92400e; }
+.mam-cf-actions { display: flex; gap: 8px; align-items: flex-start; }
+.mam-cf-actions .button-link { text-decoration: none; font-size: 15px; }
+.mam-req { color: #b32d2e; }
+.mam-inspector { border-left: 1px solid #f0f0f1; padding-left: 16px; }
+.mam-fld { margin-bottom: 12px; }
+.mam-fld label { display: block; }
+.mam-fld-l { display: block; font-weight: 600; margin-bottom: 3px; }
+.mam-chk { display: flex !important; align-items: center; gap: 6px; font-weight: 600; }
+.mam-logic { margin-top: 16px; padding-top: 12px; border-top: 1px solid #f0f0f1; }
+.mam-logic-row { margin: 8px 0; }
+.mam-rule { display: flex; gap: 6px; margin-bottom: 6px; align-items: center; flex-wrap: wrap; }
+.mam-rule select, .mam-rule input { max-width: 130px; }
+.mam-pane { max-width: 720px; }
+.mam-pane h3 { margin-top: 24px; }
+.mam-grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.mam-note { border: 1px solid #dcdcde; border-radius: 4px; padding: 12px 16px; margin: 12px 0; }
+.mam-note-head { display: flex; justify-content: space-between; }
+.mam-preview { max-width: 760px; margin-top: 16px; border: 1px solid #dcdcde; }
+.mam-settings h2 { margin-top: 32px; }
+
+.mam-status-table th { width: 260px; text-align: left; }
+.mam-st { width: 28px; text-align: center; font-size: 14px; }
+.mam-st-ok { color: #16a34a; }
+.mam-st-warn { color: #d97706; }
+.mam-st-bad { color: #dc2626; }
